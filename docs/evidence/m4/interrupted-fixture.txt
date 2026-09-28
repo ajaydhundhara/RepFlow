@@ -1,0 +1,6 @@
+2026-09-19 emulator verification, terminal-navigation follow-up run:
+- At 07:36:55, Android System UI requested transient audio focus with USAGE_NOTIFICATION.
+- RepFlow abandoned audio focus and committed revision 17 as PAUSED during exercise rest.
+- The uninterrupted fixture test timed out waiting for completion; this was the required focus-loss pause, not timing drift or a falsely completed routine.
+- Unrelated notification content and raw system logs are deliberately excluded.
+- The clean repeat uses the emulator's DND test setting to suppress unrelated notification sounds, then restores its previous setting. Focus-interruption tests remain in the suite.

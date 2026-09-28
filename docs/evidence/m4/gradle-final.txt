@@ -1,0 +1,203 @@
+> Task :core:workout:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:workout:processResources NO-SOURCE
+> Task :core:workout:processTestResources
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:javaPreCompileDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:parseDebugLocalResources
+> Task :app:compileDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:generateDebugRFile
+> Task :app:mergeDebugAndroidTestManifest
+> Task :app:mergeDebugResources
+> Task :app:processDebugAndroidTestManifest
+> Task :app:generateDebugAndroidTestBuildConfig
+> Task :app:generateDebugAndroidTestResources
+> Task :app:packageDebugAndroidTestResources
+> Task :app:processDebugAndroidTestNavigationResources
+> Task :app:processDebugManifestForPackage
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:parseDebugAndroidTestLocalResources
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:generateDebugAndroidTestRFile
+> Task :app:generateReleaseBuildConfig
+> Task :app:generateReleaseResources
+> Task :app:packageReleaseResources
+> Task :core:workout:compileKotlin
+> Task :app:processReleaseNavigationResources
+> Task :core:workout:compileJava NO-SOURCE
+> Task :core:workout:classes UP-TO-DATE
+> Task :core:workout:jar
+> Task :app:javaPreCompileRelease
+> Task :app:parseReleaseLocalResources
+> Task :app:extractProguardFiles
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:generateReleaseRFile
+> Task :app:mergeDebugAssets
+> Task :app:processDebugResources
+> Task :app:compressDebugAssets
+> Task :core:workout:compileTestKotlin
+> Task :app:generateDebugGlobalSynthetics
+> Task :core:workout:compileTestJava NO-SOURCE
+> Task :core:workout:testClasses
+> Task :core:workout:test
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugJniLibFolders
+> Task :app:validateSigningDebug
+> Task :app:mergeDebugNativeLibs
+> Task :app:checkDebugDuplicateClasses
+> Task :app:writeDebugAppMetadata
+> Task :app:mergeLibDexDebug
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:mergeReleaseJniLibFolders
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so. Run with --info option to learn more.
+
+> Task :app:mergeReleaseNativeLibs
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:checkReleaseAarMetadata
+> Task :app:compileReleaseNavigationResources
+> Task :app:checkReleaseDuplicateClasses
+
+> Task :app:stripReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so. Run with --info option to learn more.
+
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :app:extractReleaseNativeSymbolTables
+> Task :app:processReleaseMainManifest
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:processReleaseManifest
+> Task :app:desugarReleaseFileDependencies
+> Task :app:mergeReleaseStartupProfile
+> Task :app:processReleaseManifestForPackage
+> Task :app:mergeReleaseResources
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseArtProfile
+> Task :app:mergeReleaseAssets
+> Task :app:compressReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:processReleaseResources
+> Task :app:collectReleaseDependencies
+> Task :app:sdkReleaseDependencyData
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:copyRoomSchemasToAndroidTestAssetsDebugAndroidTest
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:generateDebugAndroidTestGlobalSynthetics
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:compileDebugAndroidTestNavigationResources
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :app:optimizeReleaseResources
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:processDebugAndroidTestResources
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :app:kspDebugKotlin
+> Task :app:kspReleaseKotlin
+> Task :app:mergeExtDexDebug
+> Task :app:mergeExtDexRelease
+> Task :app:compileReleaseKotlin
+> Task :app:compileDebugKotlin
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:generateDebugLintReportModel
+> Task :app:kspDebugAndroidTestKotlin
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:mergeDebugJavaResource
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:compileDebugUnitTestKotlin
+
+> Task :app:compileDebugAndroidTestKotlin
+w: file:///Users/ajay/Downloads/RepFlow/app/src/androidTest/kotlin/com/repflow/app/PlayerUiTest.kt:121:75 'fun getRunningServices(p0: Int): (Mutable)List<ActivityManager.RunningServiceInfo!>!' is deprecated. Deprecated in Java.
+w: file:///Users/ajay/Downloads/RepFlow/app/src/androidTest/kotlin/com/repflow/app/PlayerUiTest.kt:344:74 'fun getRunningServices(p0: Int): (Mutable)List<ActivityManager.RunningServiceInfo!>!' is deprecated. Deprecated in Java.
+
+> Task :app:dexBuilderRelease
+> Task :app:compileDebugAndroidTestJavaWithJavac
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:testDebugUnitTest
+> Task :app:mergeReleaseGlobalSynthetics
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:processReleaseJavaRes
+> Task :app:processDebugAndroidTestJavaRes
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:packageDebug
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :app:mergeReleaseJavaResource
+> Task :app:packageDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:mergeDexRelease
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintVitalAnalyzeRelease
+Starting 38 tests on Pixel_9a(AVD) - 16
+
+com.repflow.app.LifecycleDriverSetup > seedDesignatedDebugDevice[Pixel_9a(AVD) - 16] [33mSKIPPED [0m
+Pixel_9a(AVD) - 16 Tests 3/38 completed. (1 skipped) (0 failed)
+> Task :app:lintAnalyzeDebug
+Pixel_9a(AVD) - 16 Tests 5/38 completed. (1 skipped) (0 failed)
+> Task :app:connectedDebugAndroidTest
+
+Pixel_9a(AVD) - 16 Tests 6/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 9/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 10/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 12/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 17/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 21/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 23/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 24/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 26/38 completed. (1 skipped) (0 failed)
+Pixel_9a(AVD) - 16 Tests 27/38 completed. (1 skipped) (0 failed)
+Finished 39 tests on Pixel_9a(AVD) - 16
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///Users/ajay/Downloads/RepFlow/app/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///Users/ajay/Downloads/RepFlow/app/build/reports/lint-results-debug.sarif
+
+> Task :app:lintDebug
+> Task :app:lintVitalReportRelease
+> Task :app:lintVitalRelease
+> Task :app:compileReleaseArtProfile
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+
+[Incubating] Problems report is available at: file:///Users/ajay/Downloads/RepFlow/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 4m 27s
+144 actionable tasks: 144 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.5.0/userguide/configuration_cache_enabling.html

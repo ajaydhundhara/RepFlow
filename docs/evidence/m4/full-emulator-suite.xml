@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="39" failures="0" errors="0" skipped="1" time="247.324" timestamp="2026-09-19T02:14:08" hostname="localhost">
+  <testsuite name="com.repflow.app.HomeSmokeTest" tests="1" failures="0" errors="0" skipped="0" time="2.631" timestamp="2026-09-19T02:14:08" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_9a(AVD) - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="emptyHomeShowsAddExerciseWithoutOnboarding" classname="com.repflow.app.HomeSmokeTest" time="2.631" />
+  </testsuite>
+  <testsuite name="com.repflow.app.LifecycleDriverSetup" tests="1" failures="0" errors="0" skipped="1" time="0.001" timestamp="2026-09-19T02:14:08" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_9a(AVD) - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="seedDesignatedDebugDevice" classname="com.repflow.app.LifecycleDriverSetup" time="0.001">
+      <skipped />
+    </testcase>
+  </testsuite>
+  <testsuite name="com.repflow.app.PlayerUiTest" tests="20" failures="0" errors="0" skipped="0" time="188.167" timestamp="2026-09-19T02:14:08" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_9a(AVD) - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="largeDarkLandscapeStillExposesPauseAndRecovery" classname="com.repflow.app.PlayerUiTest" time="8.227" />
+    <testcase name="M4_routeLossPausesExactlyAndLateOwnerCallbackCannotPauseResume" classname="com.repflow.app.PlayerUiTest" time="4.843" />
+    <testcase name="M4_missingCompletionCallbackDisposesWithinEightSeconds" classname="com.repflow.app.PlayerUiTest" time="10.635" />
+    <testcase name="skipRestStartsNextHoldWithoutAddingARep" classname="com.repflow.app.PlayerUiTest" time="16.286" />
+    <testcase name="M4_summaryBackRemainsHomeAfterRotation" classname="com.repflow.app.PlayerUiTest" time="2.713" />
+    <testcase name="startingWorkoutCancelsNativePreviewWithoutASecondSession" classname="com.repflow.app.PlayerUiTest" time="2.11" />
+    <testcase name="M4_obsoleteNotificationWithNoLiveOwnerPreservesPausedWorkout" classname="com.repflow.app.PlayerUiTest" time="1.774" />
+    <testcase name="M4_cancelSnapshotLoadCannotStartAfterItReturns" classname="com.repflow.app.PlayerUiTest" time="1.67" />
+    <testcase name="fixtureRunsEndToEndWithActualServiceRoomAndTenReps" classname="com.repflow.app.PlayerUiTest" time="110.795" />
+    <testcase name="U07_U08_U09_pauseRotateResumeCancelDialogAndEndPersistPartialSummary" classname="com.repflow.app.PlayerUiTest" time="5.934" />
+    <testcase name="M4_silentGuidanceDoesNotPauseWhenAnotherAppTakesFocus" classname="com.repflow.app.PlayerUiTest" time="2.448" />
+    <testcase name="M4_nativeChannelBlockingIsDetected" classname="com.repflow.app.PlayerUiTest" time="1.022" />
+    <testcase name="M4_voiceDisappearingBeforeResumePreservesPauseUntilFallbackChoice" classname="com.repflow.app.PlayerUiTest" time="2.725" />
+    <testcase name="M4_resourceFailurePausesAndDoesNotReacquireAfterShutdown" classname="com.repflow.app.PlayerUiTest" time="2.544" />
+    <testcase name="M4_notificationStatusIsObservedAfterSettingsChanges" classname="com.repflow.app.PlayerUiTest" time="2.441" />
+    <testcase name="unavailableVoiceOffersFallbackBeforeAnyRepStarts" classname="com.repflow.app.PlayerUiTest" time="1.786" />
+    <testcase name="M4_cancelInitialPersistenceWaitsForCancellationAndReleasesResources" classname="com.repflow.app.PlayerUiTest" time="1.578" />
+    <testcase name="cancellingAudioSetupClosesResourcesWithoutCreatingSession" classname="com.repflow.app.PlayerUiTest" time="1.199" />
+    <testcase name="audioFocusInterruptionPausesAndFocusGainDoesNotResume" classname="com.repflow.app.PlayerUiTest" time="2.585" />
+    <testcase name="notificationPauseStopAndStaleActionCannotStopNewSession" classname="com.repflow.app.PlayerUiTest" time="4.852" />
+  </testsuite>
+  <testsuite name="com.repflow.app.RoutineUiTest" tests="6" failures="0" errors="0" skipped="0" time="55.266" timestamp="2026-09-19T02:14:08" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_9a(AVD) - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="U05_U06_customSetConfirmationInvalidFieldsAndUnsavedBack" classname="com.repflow.app.RoutineUiTest" time="7.612" />
+    <testcase name="U03_U04_duplicateMenuReorderAndDeletePreserveIndependentSettings" classname="com.repflow.app.RoutineUiTest" time="9.252" />
+    <testcase name="U02_fixtureEnteredThroughUiSurvivesCloseAndReopenWith109Seconds" classname="com.repflow.app.RoutineUiTest" time="13.809" />
+    <testcase name="settingsSavePreparationAppearanceAndLandscapeEditor" classname="com.repflow.app.RoutineUiTest" time="3.96" />
+    <testcase name="U12_largeFontsDarkThemeAndLandscapeKeepEditorActionsReachable" classname="com.repflow.app.RoutineUiTest" time="7.891" />
+    <testcase name="U04_dragReordersAndPersistsOnDrop" classname="com.repflow.app.RoutineUiTest" time="12.742" />
+  </testsuite>
+  <testsuite name="com.repflow.app.StorageIntegrationTest" tests="11" failures="0" errors="0" skipped="0" time="0.556" timestamp="2026-09-19T02:14:08" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_9a(AVD) - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="initialSnapshotRejectsInterveningEditAndActiveSessionLocksAllMutations" classname="com.repflow.app.StorageIntegrationTest" time="0.086" />
+    <testcase name="corruptAndUnsupportedCheckpointIsPreservedAndNeverOverwritten" classname="com.repflow.app.StorageIntegrationTest" time="0.028" />
+    <testcase name="duplicateReorderDeleteAndMetadataRemainIndependent" classname="com.repflow.app.StorageIntegrationTest" time="0.173" />
+    <testcase name="concurrentStartsAllowExactlyOneActiveSession" classname="com.repflow.app.StorageIntegrationTest" time="0.027" />
+    <testcase name="preferencesDefaultsAppearanceAndFileReopen" classname="com.repflow.app.StorageIntegrationTest" time="0.059" />
+    <testcase name="exportedVersionOneSchemaOpensWithoutDestructiveMigration" classname="com.repflow.app.StorageIntegrationTest" time="0.116" />
+    <testcase name="sqlFailureRollsBackExerciseAndRevisionTogether" classname="com.repflow.app.StorageIntegrationTest" time="0.034" />
+    <testcase name="completionRollbackNeverPublishesUncommittedCounts" classname="com.repflow.app.StorageIntegrationTest" time="0.001" />
+    <testcase name="firstCreationFixtureAndFileReopenPreserveDataAndSchema" classname="com.repflow.app.StorageIntegrationTest" time="0.031" />
+    <testcase name="staleEditsInvalidOrderAndInvalidPlanLeaveDatabaseUnchanged" classname="com.repflow.app.StorageIntegrationTest" time="0.001" />
+    <testcase name="checkpointRoundTripUsesRealRoomAndRecoversExactPauseWithoutDeadlines" classname="com.repflow.app.StorageIntegrationTest" time="0.0" />
+  </testsuite>
+</testsuites>

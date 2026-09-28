@@ -1,0 +1,25 @@
+{
+  "mechanism": "force-stop",
+  "phase": "COMPLETED",
+  "result": "FAIL",
+  "physical_validation": false,
+  "guidance": "Tones; voice disabled by fixture",
+  "battery_saver": "0",
+  "apk_sha256": "f10693d949bad7f37766ea779d4408d9d3377673977cea47f09037c3d7dedbdc",
+  "model": "sdk_gphone64_arm64",
+  "build": "google/sdk_gphone64_arm64/emu64a:16/BE2A.250530.026.D1/13818094:user/release-keys",
+  "api": "36",
+  "wake_lock_before_interruption": false,
+  "termination_started_from": "Workout complete",
+  "stored_before_reopen": {
+    "phase": "COMPLETED",
+    "revision": 5,
+    "remainingMs": 0,
+    "completedReps": 1,
+    "completedSets": 1,
+    "completedExercises": 1,
+    "deliberatelyPaused": false,
+    "saved": null
+  },
+  "error": "Expected visible control/phase: Workout complete"
+}

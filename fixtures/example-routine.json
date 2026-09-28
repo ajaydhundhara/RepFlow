@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "10000000-0000-4000-8000-000000000001",
+  "name": "Example workout - testing only",
+  "prepareSeconds": 5,
+  "exercises": [
+    {
+      "id": "20000000-0000-4000-8000-000000000001",
+      "position": 0,
+      "name": "Squat hold",
+      "sets": [
+        {
+          "id": "30000000-0000-4000-8000-000000000001",
+          "position": 0,
+          "reps": 3
+        },
+        {
+          "id": "30000000-0000-4000-8000-000000000002",
+          "position": 1,
+          "reps": 3
+        }
+      ],
+      "holdSeconds": 5,
+      "repGapSeconds": 2,
+      "setRestSeconds": 30,
+      "restAfterSeconds": 20
+    },
+    {
+      "id": "20000000-0000-4000-8000-000000000002",
+      "position": 1,
+      "name": "Calf raise",
+      "sets": [
+        {
+          "id": "30000000-0000-4000-8000-000000000003",
+          "position": 0,
+          "reps": 4
+        }
+      ],
+      "holdSeconds": 2,
+      "repGapSeconds": 1,
+      "setRestSeconds": 30,
+      "restAfterSeconds": 30
+    }
+  ]
+}

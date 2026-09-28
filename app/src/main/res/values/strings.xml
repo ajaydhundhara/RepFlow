@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RepFlow</string>
+    <string name="home_title">Your workout</string>
+    <string name="home_empty">No exercises yet. Add exercises to build your workout.</string>
+    <string name="home_description">Choose your reps and timing. We’ll guide you.</string>
+    <string name="add_exercise">Add exercise</string>
+</resources>

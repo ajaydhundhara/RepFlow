@@ -1,0 +1,64 @@
+{
+  "fixture": "example-routine.json",
+  "expectedGuidedReps": 10,
+  "expectedSets": 3,
+  "expectedExercises": 2,
+  "expectedTimedSecondsExcludingAnnouncementsAndPauses": 109,
+  "exerciseIntervalSeconds": [
+    68,
+    11
+  ],
+  "preparationSecondsTotal": 10,
+  "exerciseTransitionSecondsTotal": 20,
+  "lastExerciseRestApplied": false,
+  "referenceCases": [
+    {
+      "id": "E01",
+      "reps": [
+        3
+      ],
+      "hold": 5,
+      "gap": 2,
+      "setRest": 0,
+      "prepare": 0,
+      "seconds": 19
+    },
+    {
+      "id": "E02",
+      "reps": [
+        3,
+        3
+      ],
+      "hold": 5,
+      "gap": 2,
+      "setRest": 30,
+      "prepare": 0,
+      "seconds": 68
+    },
+    {
+      "id": "E03",
+      "reps": [
+        3,
+        3
+      ],
+      "hold": 5,
+      "gap": 2,
+      "setRest": 30,
+      "prepare": 5,
+      "seconds": 73
+    },
+    {
+      "id": "E04",
+      "reps": [
+        10,
+        8,
+        6
+      ],
+      "hold": 5,
+      "gap": 2,
+      "setRest": 30,
+      "prepare": 5,
+      "seconds": 227
+    }
+  ]
+}

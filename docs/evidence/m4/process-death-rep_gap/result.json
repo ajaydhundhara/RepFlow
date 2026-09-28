@@ -1,0 +1,39 @@
+{
+  "mechanism": "process-death",
+  "phase": "REP_GAP",
+  "result": "PASS",
+  "physical_validation": false,
+  "guidance": "Tones; voice disabled by fixture",
+  "battery_saver": "0",
+  "apk_sha256": "f10693d949bad7f37766ea779d4408d9d3377673977cea47f09037c3d7dedbdc",
+  "model": "sdk_gphone64_arm64",
+  "build": "google/sdk_gphone64_arm64/emu64a:16/BE2A.250530.026.D1/13818094:user/release-keys",
+  "api": "36",
+  "wake_lock_before_interruption": true,
+  "termination_started_from": "Rest between reps",
+  "stored_before_reopen": {
+    "phase": "REP_GAP",
+    "revision": 5,
+    "remainingMs": 29975,
+    "completedReps": 1,
+    "completedSets": 0,
+    "completedExercises": 0,
+    "deliberatelyPaused": false,
+    "saved": null
+  },
+  "wake_lock_after_pause_or_terminal": false,
+  "stored_after_recovery": {
+    "phase": "PAUSED",
+    "revision": 9,
+    "remainingMs": 29004,
+    "completedReps": 1,
+    "completedSets": 0,
+    "completedExercises": 0,
+    "deliberatelyPaused": true,
+    "saved": {
+      "phase": "REP_GAP",
+      "durationMs": 30000,
+      "remainingMs": 29004
+    }
+  }
+}

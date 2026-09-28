@@ -1,0 +1,8 @@
+core com.repflow.workout.EngineRegressionTest {'tests': '17', 'failures': '0', 'errors': '0', 'skipped': '0'}
+core com.repflow.workout.EngineAcceptanceTest {'tests': '23', 'failures': '0', 'errors': '0', 'skipped': '0'}
+core com.repflow.workout.CoreIsolationTest {'tests': '1', 'failures': '0', 'errors': '0', 'skipped': '0'}
+app-unit com.repflow.app.EditorTest {'tests': '9', 'failures': '0', 'errors': '0', 'skipped': '0'}
+app-unit com.repflow.app.AudioPolicyTest {'tests': '3', 'failures': '0', 'errors': '0', 'skipped': '0'}
+app-unit com.repflow.app.CoordinatorTest {'tests': '13', 'failures': '0', 'errors': '0', 'skipped': '0'}
+emulator  {'tests': '27', 'failures': '0', 'errors': '0', 'skipped': '0'}
+Final targeted notification reconnection: 1 test, 0 failures, 0 errors, 0 skipped; this repeats one of the 27 full-suite cases.

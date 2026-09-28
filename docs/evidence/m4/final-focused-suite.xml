@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="4" failures="0" errors="0" skipped="0" time="21.564" timestamp="2026-09-19T02:15:31" hostname="localhost">
+  <testsuite name="com.repflow.app.PlayerUiTest" tests="4" failures="0" errors="0" skipped="0" time="20.925" timestamp="2026-09-19T02:15:31" hostname="localhost">
+    <properties>
+      <property name="device" value="Pixel_9a(AVD) - 16" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="M4_routeLossPausesExactlyAndLateOwnerCallbackCannotPauseResume" classname="com.repflow.app.PlayerUiTest" time="5.802" />
+    <testcase name="M4_missingCompletionCallbackDisposesWithinEightSeconds" classname="com.repflow.app.PlayerUiTest" time="10.38" />
+    <testcase name="M4_summaryBackRemainsHomeAfterRotation" classname="com.repflow.app.PlayerUiTest" time="3.151" />
+    <testcase name="M4_cancelInitialPersistenceWaitsForCancellationAndReleasesResources" classname="com.repflow.app.PlayerUiTest" time="1.592" />
+  </testsuite>
+</testsuites>

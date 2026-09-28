@@ -1,0 +1,43 @@
+event=ack revision=2 phase=PREPARE_EXERCISE observedMs=159230202 success=true
+event=observation revision=2 phase=PREPARE_EXERCISE intendedMs=159235187 observedMs=159235251 latenessMs=64 interrupted=false
+event=ack revision=4 phase=HOLD observedMs=159235257 success=true
+event=observation revision=4 phase=HOLD intendedMs=159240187 observedMs=159240203 latenessMs=16 interrupted=false
+event=ack revision=5 phase=REP_GAP observedMs=159240209 success=true
+event=observation revision=5 phase=REP_GAP intendedMs=159242187 observedMs=159242225 latenessMs=38 interrupted=false
+event=ack revision=6 phase=HOLD observedMs=159242227 success=true
+event=observation revision=6 phase=HOLD intendedMs=159247187 observedMs=159247284 latenessMs=97 interrupted=false
+event=ack revision=7 phase=REP_GAP observedMs=159247291 success=true
+event=observation revision=7 phase=REP_GAP intendedMs=159249187 observedMs=159249204 latenessMs=17 interrupted=false
+event=ack revision=8 phase=HOLD observedMs=159249213 success=true
+event=observation revision=8 phase=HOLD intendedMs=159254187 observedMs=159254257 latenessMs=70 interrupted=false
+event=ack revision=9 phase=SET_REST observedMs=159254262 success=true
+event=observation revision=9 phase=SET_REST intendedMs=159284187 observedMs=159284213 latenessMs=26 interrupted=false
+event=ack revision=11 phase=HOLD observedMs=159284219 success=true
+event=observation revision=11 phase=HOLD intendedMs=159289187 observedMs=159289242 latenessMs=55 interrupted=false
+event=ack revision=12 phase=REP_GAP observedMs=159289247 success=true
+event=observation revision=12 phase=REP_GAP intendedMs=159291187 observedMs=159291261 latenessMs=74 interrupted=false
+event=ack revision=13 phase=HOLD observedMs=159291266 success=true
+event=observation revision=13 phase=HOLD intendedMs=159296187 observedMs=159296199 latenessMs=12 interrupted=false
+event=ack revision=14 phase=REP_GAP observedMs=159296211 success=true
+event=observation revision=14 phase=REP_GAP intendedMs=159298187 observedMs=159298216 latenessMs=29 interrupted=false
+event=ack revision=15 phase=HOLD observedMs=159298239 success=true
+event=observation revision=15 phase=HOLD intendedMs=159303187 observedMs=159303242 latenessMs=55 interrupted=false
+event=ack revision=16 phase=EXERCISE_REST observedMs=159303246 success=true
+event=observation revision=16 phase=EXERCISE_REST intendedMs=159323187 observedMs=159323284 latenessMs=97 interrupted=false
+event=ack revision=18 phase=PREPARE_EXERCISE observedMs=159323293 success=true
+event=observation revision=18 phase=PREPARE_EXERCISE intendedMs=159328187 observedMs=159328227 latenessMs=40 interrupted=false
+event=ack revision=20 phase=HOLD observedMs=159328234 success=true
+event=observation revision=20 phase=HOLD intendedMs=159330187 observedMs=159330242 latenessMs=55 interrupted=false
+event=ack revision=21 phase=REP_GAP observedMs=159330245 success=true
+event=observation revision=21 phase=REP_GAP intendedMs=159331187 observedMs=159331255 latenessMs=68 interrupted=false
+event=ack revision=22 phase=HOLD observedMs=159331259 success=true
+event=observation revision=22 phase=HOLD intendedMs=159333187 observedMs=159333270 latenessMs=83 interrupted=false
+event=ack revision=23 phase=REP_GAP observedMs=159333275 success=true
+event=observation revision=23 phase=REP_GAP intendedMs=159334187 observedMs=159334277 latenessMs=90 interrupted=false
+event=ack revision=24 phase=HOLD observedMs=159334281 success=true
+event=observation revision=24 phase=HOLD intendedMs=159336187 observedMs=159336199 latenessMs=12 interrupted=false
+event=ack revision=25 phase=REP_GAP observedMs=159336203 success=true
+event=observation revision=25 phase=REP_GAP intendedMs=159337187 observedMs=159337206 latenessMs=19 interrupted=false
+event=ack revision=26 phase=HOLD observedMs=159337211 success=true
+event=observation revision=26 phase=HOLD intendedMs=159339187 observedMs=159339229 latenessMs=42 interrupted=false
+event=ack revision=27 phase=COMPLETED observedMs=159339237 success=true

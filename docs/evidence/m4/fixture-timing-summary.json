@@ -1,0 +1,8 @@
+{
+  "uninterrupted_boundary_samples": 21,
+  "p95_lateness_ms": 97,
+  "sample_target_met": true,
+  "interruption_samples": [],
+  "acknowledgements": 22,
+  "physical_30_minute_gate": "Requires separately recorded device/run evidence"
+}

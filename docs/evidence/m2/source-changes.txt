@@ -1,0 +1,42 @@
+M2 source/evidence comparison against pre-edit baseline. A = added, M = modified.
+Build/cache/local files excluded.
+
+M PROGRESS.md
+M README.md
+M app/build.gradle.kts
+A app/schemas/com.repflow.app.data.db.RepFlowDatabase/1.json
+M app/src/androidTest/kotlin/com/repflow/app/HomeSmokeTest.kt
+A app/src/androidTest/kotlin/com/repflow/app/RoutineUiTest.kt
+A app/src/androidTest/kotlin/com/repflow/app/StorageIntegrationTest.kt
+M app/src/main/kotlin/com/repflow/app/MainActivity.kt
+M app/src/main/kotlin/com/repflow/app/RepFlowApplication.kt
+A app/src/main/kotlin/com/repflow/app/data/db/RepFlowDatabase.kt
+A app/src/main/kotlin/com/repflow/app/data/preferences/PreferencesRepository.kt
+A app/src/main/kotlin/com/repflow/app/data/repository/CheckpointCodec.kt
+A app/src/main/kotlin/com/repflow/app/data/repository/RoutineRepository.kt
+A app/src/main/kotlin/com/repflow/app/data/repository/SessionRepository.kt
+M app/src/main/kotlin/com/repflow/app/di/AppContainer.kt
+A app/src/main/kotlin/com/repflow/app/ui/Fields.kt
+A app/src/main/kotlin/com/repflow/app/ui/RoutineViewModels.kt
+A app/src/main/kotlin/com/repflow/app/ui/editor/EditorDraft.kt
+A app/src/main/kotlin/com/repflow/app/ui/editor/EditorScreen.kt
+A app/src/main/kotlin/com/repflow/app/ui/editor/EditorViewModel.kt
+M app/src/main/kotlin/com/repflow/app/ui/home/HomeScreen.kt
+A app/src/main/kotlin/com/repflow/app/ui/settings/SettingsScreen.kt
+M app/src/main/res/values/strings.xml
+A app/src/test/kotlin/com/repflow/app/EditorTest.kt
+M build.gradle.kts
+M core/workout/src/main/kotlin/com/repflow/workout/engine/WorkoutEngine.kt
+A core/workout/src/main/kotlin/com/repflow/workout/model/CheckpointValidator.kt
+M docs/ACCEPTANCE_TESTS.md
+M docs/ANDROID_ARCHITECTURE.md
+A docs/M2_IMPLEMENTATION.md
+M docs/TOOLCHAIN.md
+A docs/evidence/m2/repflow-m2-configured-dark-large-font-landscape.png
+A docs/evidence/m2/repflow-m2-configured-light.png
+A docs/evidence/m2/repflow-m2-editor-dark-large-font-landscape.png
+A docs/evidence/m2/repflow-m2-editor-dark-large-font.png
+A docs/evidence/m2/repflow-m2-empty-light.png
+A docs/evidence/m2/source-changes.txt
+A docs/evidence/m2/verification.md
+M gradle/libs.versions.toml

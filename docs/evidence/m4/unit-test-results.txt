@@ -1,0 +1,7 @@
+com.repflow.workout.CoreIsolationTest: 1 tests, 0 failures, 0 errors, 0 skipped
+com.repflow.workout.EngineAcceptanceTest: 23 tests, 0 failures, 0 errors, 0 skipped
+com.repflow.workout.EngineRegressionTest: 17 tests, 0 failures, 0 errors, 0 skipped
+com.repflow.app.AudioPolicyTest: 3 tests, 0 failures, 0 errors, 0 skipped
+com.repflow.app.CoordinatorTest: 22 tests, 0 failures, 0 errors, 0 skipped
+com.repflow.app.EditorTest: 9 tests, 0 failures, 0 errors, 0 skipped
+com.repflow.app.OwnershipTest: 7 tests, 0 failures, 0 errors, 0 skipped
